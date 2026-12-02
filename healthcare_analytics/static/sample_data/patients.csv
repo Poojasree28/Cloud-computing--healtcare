@@ -1,0 +1,6 @@
+patient_code,name,age,gender,department,diagnosis,blood_pressure,blood_glucose,cholesterol,admission_date,contact
+P2001,Demo Patient One,45,Male,Cardiology,Hypertension,138/88,145,210,2026-01-12,
+P2002,Demo Patient Two,36,Female,General Medicine,Diabetes,126/82,168,190,2026-01-15,
+P2003,Demo Patient Three,52,Male,Cardiology,High Cholesterol,142/90,112,245,2026-02-02,
+P2004,Demo Patient Four,29,Female,Endocrinology,Diabetes,118/78,,175,2026-02-10,
+P2005,Demo Patient Five,61,Male,General Medicine,Hypertension,150/94,132,220,2026-02-19,

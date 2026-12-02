@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block page_heading %}Audit Reports{% endblock %}{% block content %}
+<div class="welcome-row"><div><h2>Application activity</h2><p>Review a basic audit trail of changes made in this demo.</p></div><a class="btn btn-outline-primary" href="{{ url_for('export_csv') }}">↓ Export patient CSV</a></div>
+<div class="panel-card"><div class="panel-heading"><div><h3>Recent activity log</h3><p>Records are logged when patients are added, edited, deleted, or imported.</p></div></div><div class="table-responsive"><table class="table"><thead><tr><th>Action</th><th>Details</th><th>Date and time</th></tr></thead><tbody>{% for l in logs %}<tr><td><span class="soft-tag">{{ l.action }}</span></td><td>{{ l.detail or '—' }}</td><td>{{ l.created_at }}</td></tr>{% else %}<tr><td colspan="3" class="empty-state">No activity has been recorded yet.</td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}
